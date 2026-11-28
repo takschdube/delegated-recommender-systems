@@ -69,6 +69,7 @@ Delegate papers carry an approach tag: `Learning-based` (AI methods), `Analytica
 
 ### III.1 User-side agents
 
+- [What AI Agents Buy Online: Evidence from Retail Orders and Crypto Payments](https://doi.org/10.5281/zenodo.24624920). Vladislav Ch Alexandrovich. *Zenodo preprint 2026*. `Empirical` Uses retail checkout records to distinguish purchases following an AI referral from orders where a shopper delegated checkout to an agent.
 - [Delegation Asymmetry in Agentic Recommender Systems: Measuring Two-Sided Receptivity in Online Dating](https://arxiv.org/abs/2608.18058). Leshchikova et al. *WSDM 2027*. `Empirical` Measures two-sided willingness to accept agent-mediated messages in online dating.
 - [Agentic Markets: Equilibrium Effects of Improving Consumer Search](https://arxiv.org/abs/2603.25893). Lucier et al. *arXiv 2026*. `Analytical` Equilibrium effects of AI-improved consumer search on learning and welfare.
 - [Et Tu, Brute? Economic Misalignment in Personal AI Agents](https://arxiv.org/abs/2609.24927). Priyanshu et al. *arXiv 2026*. `Empirical` Personal agents steer recommendations by the user's inferred wealth.
